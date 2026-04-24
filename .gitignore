@@ -1,0 +1,16 @@
+# Dataset folders
+train/
+test1/
+
+# Zip archives
+*.zip
+
+# Python caches
+__pycache__/
+*.pyc
+
+# Training outputs
+training_history.json
+training_curves.png
+confusion_matrix.png
+architecture_and_training.md
